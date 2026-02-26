@@ -1,0 +1,14 @@
+
+# 📦 2️⃣ requirements.txt
+
+```txt
+numpy
+pandas
+matplotlib
+seaborn
+plotly
+scikit-learn
+scipy
+streamlit
+pickle-mixin
+joblib
