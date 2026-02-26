@@ -19,8 +19,7 @@ Instead of relying on subjective genre labels, this project uses data-driven clu
 
 ---
 
-## 📊 Dataset :LINK[LINK](https://drive.google.com/file/d/1eGiI_gYzwa1mP2VGdMiQB2GM5K64_chs/view)
-
+## 📊 Dataset :
 - ~95,000 Amazon Music tracks  
 - Audio Features Used:
   - Danceability
@@ -34,6 +33,7 @@ Instead of relying on subjective genre labels, this project uses data-driven clu
   - Tempo
   - Duration (ms)
 
+ Dataset :[LINK](https://drive.google.com/file/d/1eGiI_gYzwa1mP2VGdMiQB2GM5K64_chs/view)
 ---
 
 ## 🏗 System Architecture
